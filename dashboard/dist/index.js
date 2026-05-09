@@ -2655,6 +2655,6 @@
     // -------------------------------------------------------------------------
 
     if (window.__HERMES_PLUGINS__ && typeof window.__HERMES_PLUGINS__.register === "function") {
-        window.__HERMES_PLUGINS__.register("kanban", KanbanPage);
+        window.__HERMES_PLUGINS__.register("kanban_swimlanes", KanbanPage);
     }
 })();

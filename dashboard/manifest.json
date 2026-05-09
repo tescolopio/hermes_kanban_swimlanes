@@ -6,7 +6,9 @@
     "version": "1.0.0",
     "tab": {
         "path": "/kanban-swimlanes",
-        "position": "after:skills"
+        "position": "after:skills",
+        "override": "/kanban",
+        "hidden": true
     },
     "entry": "dist/index.js",
     "css": "dist/style.css",
