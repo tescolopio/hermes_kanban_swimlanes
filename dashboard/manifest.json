@@ -1,0 +1,14 @@
+{
+    "name": "kanban_swimlanes",
+    "label": "Kanban Swimlanes",
+    "description": "Swimlane-focused kanban board with project lanes, archive workflows, and bulk task management",
+    "icon": "Package",
+    "version": "1.0.0",
+    "tab": {
+        "path": "/kanban-swimlanes",
+        "position": "after:skills"
+    },
+    "entry": "dist/index.js",
+    "css": "dist/style.css",
+    "api": "plugin_api.py"
+}
